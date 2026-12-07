@@ -1,6 +1,6 @@
 # Ayesha Jamal
 
-🔬 I’m currently working on **Money Laundering Detection**
+🔬 I’m currently working on **Money Laundering Detection in Financial Transaction Networks**
 
 🌱 I’m exploring **Social Network Analysis, Graph Neural Networks, and Explainable Artificial Intelligence**
 
