@@ -1,4 +1,4 @@
-# Ayesha-Jamal
+# Ayesha Jamal
 
 🔬 I’m currently working on **Money Laundering Detection**
 
